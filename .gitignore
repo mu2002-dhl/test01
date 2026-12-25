@@ -1,0 +1,12 @@
+# Local database exports, logs and secrets
+logs/
+*.log
+*.log.*
+*.sql
+!/DL24049/dl24049.sql
+!/DL24049/platform-admin/src/main/resources/db.sql
+.env
+.env.*
+!.env.example
+application-local.yaml
+application-local.yml
